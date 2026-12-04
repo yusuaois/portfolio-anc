@@ -14,14 +14,17 @@
     "uuid": "^11.1.1",
     "undici@^7": "^7.30.1",
     "glob": "^14.0.2",
-    "minimatch": "^11.0.1"
+    "minimatch": "^11.0.1",
+    "tar": "^8.1.2",
+    "ws": "^8.23.1",
+    "terser": "^5.51.4"
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
     "@sanity/client": "^6.29.1",
     "@sanity/icons": "^3.5.7",
     "@sanity/image-url": "^1.1.0",
-    "@sanity/vision": "^6.24.0",
+    "@sanity/vision": "^6.27.0",
     "esbuild": "^0.28.2",
     "framer-motion": "^11.15.0",
     "next": "^16.4.6",
@@ -31,7 +34,7 @@
     "react-hook-form": "^7.54.2",
     "react-simple-typewriter": "^5.0.1",
     "react-social-icons": "^6.18.0",
-    "sanity": "^6.24.0",
+    "sanity": "^6.27.0",
     "styled-components": "^6.1.14"
   },
   "devDependencies": {
@@ -43,6 +46,6 @@
     "tailwind-scrollbar": "^3.1.0",
     "tailwindcss": "^3.4.17",
     "typescript": "^5",
-    "wrangler": "^4.165.0"
+    "wrangler": "^4.171.0"
   }
 }
