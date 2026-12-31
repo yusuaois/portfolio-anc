@@ -45,7 +45,17 @@ export default function Projects({ projects }: Props) {
                 <span className="underline decoration-[#F7AB0A]/50">
                   Case Study {i + 1} of {projects.length}:
                 </span>{" "}
-                {project?.title}
+                {project?.linkToBuild ? (
+                  <a
+                    href={project.linkToBuild}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {project.title}
+                  </a>
+                ) : (
+                  <span>{project?.title}</span>
+                )}
               </h4>
 
               <div className="flex items-center space-x-2 justify-center flex-wrap">
